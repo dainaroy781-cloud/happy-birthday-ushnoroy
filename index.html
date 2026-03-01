@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ফর মাই লাভ - উষ্ণ</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;600&family=Dancing+Script:wght@700&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #0a0a0a; /* Dark background for suspense */
+            font-family: 'Hind Siliguri', sans-serif;
+            overflow: hidden;
+            color: #fff;
+            transition: background 2s;
+        }
+
+        /* Initial Box Style */
+        .main-box {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(255, 51, 102, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-width: 450px;
+            width: 85%;
+            z-index: 10;
+        }
+
+        /* Romantic Name Style */
+        .roman-name {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            color: #ff3366;
+            text-shadow: 0 0 15px #ff3366;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        h2 { font-weight: 300; margin-bottom: 30px; }
+
+        /* The Magical Button */
+        .magic-btn {
+            padding: 15px 35px;
+            background: linear-gradient(45deg, #ff3366, #ff00cc);
+            border: none;
+            border-radius: 50px;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 0, 204, 0.4);
+            transition: all 0.3s ease;
+        }
+        .magic-btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 8px 25px rgba(255, 0, 204, 0.6);
+        }
+
+        /* Hidden Letter and Wish */
+        #letter-scene, #wish-scene, .petals-container { display: none; }
+
+        /* Typing Effect Area */
+        #typing-text {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            text-align: left;
+            margin-bottom: 20px;
+            color: #fce4ec;
+        }
+
+        /* Wish Scene Styling */
+        #wish-scene h1 {
+            font-size: 3rem;
+            margin: 0;
+            animation: glow 2s infinite alternate;
+        }
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #ff00cc; }
+            to { text-shadow: 0 0 20px #fff, 0 0 30px #ff3366, 0 0 40px #ff3366; }
+        }
+
+        /* Falling Petals and Hearts */
+        .petals-container {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        .petal {
+            position: absolute;
+            background-color: #ff3366;
+            border-radius: 150% 0 150% 0;
+            animation: fadeOut 5s linear infinite, fall 5s linear infinite;
+        }
+        .heart-fall {
+            position: absolute;
+            color: #ff00cc;
+            font-size: 20px;
+            animation: fall 4s linear infinite;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-10vh) translateX(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(105vh) translateX(100px) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-box" id="start-scene">
+        <h2>উষ্ণ, তোমার জন্য একটা ছোট্ট সারপ্রাইজ আছে...</h2>
+        <button class="magic
